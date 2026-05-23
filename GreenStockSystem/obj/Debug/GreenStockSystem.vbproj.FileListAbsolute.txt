@@ -1,0 +1,74 @@
+C:\Users\johnd\source\repos\GreenStockSystem\GreenStockSystem\obj\Debug\GreenStockSystem.vbproj.AssemblyReference.cache
+C:\Users\johnd\source\repos\GreenStockSystem\GreenStockSystem\obj\Debug\GreenStockSystem.LoginForm.resources
+C:\Users\johnd\source\repos\GreenStockSystem\GreenStockSystem\obj\Debug\GreenStockSystem.LoginForm1.resources
+C:\Users\johnd\source\repos\GreenStockSystem\GreenStockSystem\obj\Debug\GreenStockSystem.Resources.resources
+C:\Users\johnd\source\repos\GreenStockSystem\GreenStockSystem\obj\Debug\GreenStockSystem.vbproj.GenerateResource.cache
+C:\Users\johnd\source\repos\GreenStockSystem\GreenStockSystem\obj\Debug\GreenStockSystem.vbproj.CoreCompileInputs.cache
+C:\Users\johnd\source\repos\GreenStockSystem\GreenStockSystem\obj\Debug\GreenStockSystem.ProductForm.resources
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\obj\Debug\GreenStockSystem.vbproj.AssemblyReference.cache
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\obj\Debug\GreenStockSystem.DashBoard.resources
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\obj\Debug\GreenStockSystem.LoginForm.resources
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\obj\Debug\GreenStockSystem.Resources.resources
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\obj\Debug\GreenStockSystem.ProductForm.resources
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\obj\Debug\GreenStockSystem.ReportForm.resources
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\obj\Debug\GreenStockSystem.vbproj.GenerateResource.cache
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\obj\Debug\GreenStockSystem.vbproj.CoreCompileInputs.cache
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\GreenStockSystem.exe.config
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\GreenStockSystem.exe
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\GreenStockSystem.pdb
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\GreenStockSystem.xml
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\EnvDTE.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\obj\Debug\GreenSto.95B71DCF.Up2Date
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\obj\Debug\GreenStockSystem.exe
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\obj\Debug\GreenStockSystem.xml
+C:\Users\johnd\source\repos\Finals GreenStockSystem\GreenStockSystem\obj\Debug\GreenStockSystem.pdb
